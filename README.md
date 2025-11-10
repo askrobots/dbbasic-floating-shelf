@@ -99,6 +99,17 @@ This app uses invisible edge windows to detect drag operations. No special acces
 
 Free for personal and commercial use. Created for [dbbasic.com](https://dbbasic.com)
 
+## Future Ideas
+
+### Potential Merge with Paste History
+This shelf app is essentially a visual, spatial representation of the macOS pasteboard. It could be merged with a clipboard history tool to create a unified "clipboard workspace":
+- Drag items to shelf → automatically saved to paste history
+- Copy items → appear in both history and shelf
+- Pin items from history to keep in shelf
+- See both active working items (shelf) and recent copies (history)
+
+This would be closer to what Xerox PARC likely envisioned for copy/paste in the 1970s - a visual, multi-item clipboard space - but was limited by hardware constraints of the era. We're finally able to implement the natural evolution of clipboard functionality that was always intended.
+
 ## Credits
 
 Inspired by apps like Dropover and Dragondrop. Built to provide a free, open-source alternative for the macOS community.

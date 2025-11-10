@@ -2,6 +2,8 @@
 
 A macOS utility that provides a temporary "shelf" for dragging and storing files, images, and text. Perfect for holding items while you work with multiple windows and apps.
 
+![Floating Shelf Screenshot](screenshot.png)
+
 ## Features
 
 - **Edge Detection**: Drag items to the edge of your screen to automatically reveal the floating shelf

@@ -99,6 +99,8 @@ This app uses invisible edge windows to detect drag operations. No special acces
 
 ## License
 
+MIT License - see [LICENSE](LICENSE) file for details.
+
 Free for personal and commercial use. Created for [dbbasic.com](https://dbbasic.com)
 
 ## Future Ideas
